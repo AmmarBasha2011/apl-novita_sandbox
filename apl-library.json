@@ -1,20 +1,20 @@
 {
-  "name": "novita_sandbox",
-  "package": "novita-sandbox",
-  "version": "1.0.0",
-  "title": "مكتبة novita_sandbox — مكتبة novita_sandbox للغة APL للغة APL",
-  "description": "مكتبة novita_sandbox للغة APL. كلمات عربية للغة APL تلف حزمة novita_sandbox.",
-  "entry": "novita_sandbox_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "novita-sandbox"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "novita_sandbox"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-novita_sandbox"
+ "name": "novita_sandbox",
+ "package": "novita-sandbox",
+ "version": "1.0.0",
+ "title": "مكتبة novita_sandbox للغة APL",
+ "description": "مكتبة novita_sandbox للغة APL. كلمات عربية للغة APL تلف حزمة novita_sandbox.",
+ "entry": "novita_sandbox_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "novita-sandbox"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "novita_sandbox"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-novita_sandbox"
 }
